@@ -11,9 +11,9 @@
     "uptimeMonth": "99.38%",
     "uptimeYear": "99.94%",
     "time": 130,
-    "timeDay": 102,
-    "timeWeek": 123,
-    "timeMonth": 113,
+    "timeDay": 112,
+    "timeWeek": 122,
+    "timeMonth": 115,
     "timeYear": 138,
     "dailyMinutesDown": {
       "2025-12-22": 25,
@@ -34,11 +34,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 194,
-    "timeDay": 284,
-    "timeWeek": 149,
-    "timeMonth": 206,
-    "timeYear": 189,
+    "time": 195,
+    "timeDay": 320,
+    "timeWeek": 175,
+    "timeMonth": 215,
+    "timeYear": 188,
     "dailyMinutesDown": {
       "2026-03-14": 35
     }
@@ -49,7 +49,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/langasg1.ddns.net.ico",
     "slug": "grafana",
     "status": "down",
-    "uptime": "53.00%",
+    "uptime": "52.98%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -60,7 +60,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1114,
+      "2026-12-16": 669,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -423,8 +424,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -433,7 +433,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/langasg1.ddns.net.ico",
     "slug": "plex",
     "status": "down",
-    "uptime": "60.72%",
+    "uptime": "60.70%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -444,7 +444,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1114,
+      "2026-12-16": 669,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -807,8 +808,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -828,7 +828,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-15": 1114,
+      "2026-12-16": 669,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -1191,8 +1192,7 @@
       "2025-12-20": 1440,
       "2025-12-19": 1440,
       "2025-12-18": 1440,
-      "2025-12-17": 1440,
-      "2025-12-16": 1440
+      "2025-12-17": 1440
     }
   },
   {
@@ -1201,19 +1201,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.remad.es.ico",
     "slug": "remad",
     "status": "down",
-    "uptime": "85.59%",
+    "uptime": "85.56%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "32.55%",
+    "uptimeYear": "32.36%",
     "time": 692,
-    "timeDay": 951,
-    "timeWeek": 175,
-    "timeMonth": 100,
-    "timeYear": 537,
+    "timeDay": 562,
+    "timeWeek": 189,
+    "timeMonth": 105,
+    "timeYear": 531,
     "dailyMinutesDown": {
       "2026-03-10": 114,
-      "2026-12-15": 1114,
+      "2026-12-16": 669,
+      "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
       "2026-12-12": 1440,
@@ -1473,10 +1474,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 280,
-    "timeDay": 165,
-    "timeWeek": 274,
-    "timeMonth": 249,
+    "time": 279,
+    "timeDay": 169,
+    "timeWeek": 255,
+    "timeMonth": 243,
     "timeYear": 270,
     "dailyMinutesDown": {
       "2026-02-08": 22
